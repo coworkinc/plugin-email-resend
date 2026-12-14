@@ -1,6 +1,6 @@
 # plugin-email-resend
 
-Resend: a [Mailflare](https://github.com/hieunc229/mailflare) plugin.
+Resend: a [Mailflare](https://github.com/coworkinc/mailflare) plugin.
 
 List it in Mailflare's `mailflare.config.json`; the build downloads it:
 
