@@ -8,6 +8,8 @@ import { sendWithResend, type ResendSendConfig } from "./send";
 
 export default defineMailConnector<ResendSendConfig>({
 	provider: "resend",
+	/** Send as: a domain set up on Resend by DNS records */
+	sendAs: { methods: ["dns"] },
 	/** Its entry in the system mail senders register: system mail is sent from this address when its domain sends through this provider. */
 	systemMail: { variable: "RESEND_SYSTEM_EMAIL_FROM" },
 	name: "Resend",
